@@ -140,14 +140,10 @@ A curated list of the best open-source accounts receivable (AR) management softw
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Xero Accounts Receivable (AR)](https://xero.com) - Cloud accounting software featuring online invoicing, automated invoice reminders, embedded Stripe/GoCardless pay-now buttons, and aged receivable reports.
-
-* [HighRadius](https://highradius.com) - Enterprise AI-powered Order-to-Cash (O2C) and autonomous receivables platform covering credit risk, e-invoicing, cash application, deductions, and collections.
-
-* [Versapay](https://versapay.com) - Collaborative accounts receivable network combining cloud invoice-to-cash automation with an interactive buyer-supplier payment portal.
-
-* [Billtrust](https://billtrust.com) - Cloud B2B accounts receivable automation suite offering multi-channel invoice delivery, digital lockbox cash application, credit decisioning, and collections.
-
-* [YayPay (Quadient AR)](https://quadient.com) - Predictive AR automation and collections management platform using machine learning to forecast payer behavior and automate dunning workflows.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Xero Accounts Receivable (AR)](https://xero.com) | Cloud accounting software featuring online invoicing, automated invoice reminders, embedded Stripe/GoCardless pay-now buttons, and aged receivable reports. | **$25/month** (Starter/Early plan; Standard $55/mo, Premium $90/mo) | **30-day free trial** (no credit card required; Starter plan capped at 20 invoices/quotes & 5 bills/month; unlimited users) | **~$12B–$13.5B market cap** (~$2.8B NZD revenue) |
+| [HighRadius](https://highradius.com) | Enterprise AI-powered Order-to-Cash (O2C) and autonomous receivables platform covering credit risk, e-invoicing, cash application, deductions, and collections. | **~$50,000/year** (est. starting enterprise license; $50k–$300k+/yr) | **No free tier or self-service trial** (demo-led sales walkthrough only) | **$3.1B valuation** (~$250M–$300M+ ARR) |
+| [Billtrust](https://billtrust.com) | Cloud B2B accounts receivable automation suite offering multi-channel invoice delivery, digital lockbox cash application, credit decisioning, and collections. | **~$65+/month** (est. base software; enterprise quote-based with implementation & transaction fees) | **No free tier or free trial** (30-minute guided demo & ROI consultation only) | **$1.7B acquisition valuation** (~$150M–$200M+ revenue) |
+| [YayPay (Quadient AR)](https://quadient.com) | Predictive AR automation and collections management platform using machine learning to forecast payer behavior and automate dunning workflows. | **Quote-based** (scaled by invoice volume, active accounts & ERP integrations) | **No free tier or self-service trial** (personalized live demo & weekly walkthroughs only) | **~$1.2B USD revenue** (~$505M–$546M market cap, parent Quadient SA) |
+| [Versapay](https://versapay.com) | Collaborative accounts receivable network combining cloud invoice-to-cash automation with an interactive buyer-supplier payment portal. | **Quote-based** (setup fee + annual subscription + B2B payment processing fees) | **No free tier or self-service trial** (personalized 15-minute overview demo only) | **~$40M–$70M est. ARR** (private, PE-backed by Great Hill Partners) |
